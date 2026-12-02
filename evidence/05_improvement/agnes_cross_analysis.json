@@ -1,0 +1,680 @@
+{
+  "project_id": "C2011-05",
+  "inputs": {
+    "data/processed/agnes_cpm_activities.csv": {
+      "sha256": "d893e091c3235a806f84740746850fee310bef29152da44c24637c63477e6a93"
+    },
+    "data/processed/agnes_cpm_dependencies.csv": {
+      "sha256": "61dd6332810bcce4b1d8c025a8f5b2c7ae9663da9ee920dacd311a481edb6265"
+    },
+    "data/processed/agnes_evm_activities.csv": {
+      "sha256": "ddb4f53033f14a498caf9d337d8c7eb65d76cfe0dee59d7c8ae231620f68e1ee"
+    },
+    "data/processed/agnes_evm_overview.csv": {
+      "sha256": "dfeda8da06d228dbf200f1a2d5e9896c5b25e10d9a774c7d79fd5ac6977ff047"
+    },
+    "data/processed/agnes_resource_assignments.csv": {
+      "sha256": "d6b4b282fa89d014504fdc4d92f1f4ac347748bf0d7a628938c4baa9dddb138c"
+    },
+    "data/processed/agnes_resources.csv": {
+      "sha256": "adf8f75f7692d3ddf46f0163bcd236f46a9365098367e6f00f02415a4e7b29ad"
+    }
+  },
+  "additional_evidence": {
+    "prior_cpm_results": {
+      "path": "data/derived/agnes_cpm_results.csv",
+      "all_21_cpm_rows_match": true
+    },
+    "project_workbook": {
+      "path": "data/raw/agnes/C2011-05 Telecom System Agnes.xlsx",
+      "sha256": "2cba5051fdf69ff26e4a28f864ac13ad61d2a4775e4e623536d5b1aae074346f",
+      "matches_agnes_01": true
+    },
+    "protrack_xml": {
+      "path": "data/raw/agnes/C2011-05 Telecom System Agnes.p2x",
+      "sha256": "3329cc8e3da80da28f2b3cdb7c8ba9081a567e5093337a661b7d14d9964af1b5",
+      "matches_agnes_01": true
+    }
+  },
+  "baseline_check": {
+    "working_days": 43,
+    "working_hours": 344,
+    "finish": "2011-07-15T17:00:00",
+    "activity_count": 21,
+    "relations_by_type": {
+      "FS": 25,
+      "SS": 2
+    },
+    "critical_task_ids": [
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "near_critical_threshold_work_hours": 24,
+    "near_critical_task_ids_by_total_float": [
+      6,
+      7,
+      11
+    ],
+    "tasks_with_positive_baseline_residual_float_up_to_threshold": [
+      6,
+      7,
+      11,
+      12,
+      13
+    ],
+    "all_baseline_durations_and_precedence_checks_pass": true,
+    "edge_checks": [
+      {
+        "predecessor_id": 1,
+        "successor_id": 2,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 2,
+        "successor_id": 3,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 2,
+        "successor_id": 4,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 106
+      },
+      {
+        "predecessor_id": 2,
+        "successor_id": 6,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 1
+      },
+      {
+        "predecessor_id": 3,
+        "successor_id": 8,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 4,
+        "successor_id": 5,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 72
+      },
+      {
+        "predecessor_id": 5,
+        "successor_id": 13,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 6
+      },
+      {
+        "predecessor_id": 6,
+        "successor_id": 7,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 7,
+        "successor_id": 8,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 2
+      },
+      {
+        "predecessor_id": 8,
+        "successor_id": 9,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 9,
+        "successor_id": 10,
+        "type": "SS",
+        "lag_hours": 24,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 9,
+        "successor_id": 11,
+        "type": "SS",
+        "lag_hours": 24,
+        "baseline_margin_hours": 12
+      },
+      {
+        "predecessor_id": 10,
+        "successor_id": 12,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 56
+      },
+      {
+        "predecessor_id": 10,
+        "successor_id": 14,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 11,
+        "successor_id": 12,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 68
+      },
+      {
+        "predecessor_id": 11,
+        "successor_id": 14,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 12
+      },
+      {
+        "predecessor_id": 12,
+        "successor_id": 13,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 13,
+        "successor_id": 17,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 24
+      },
+      {
+        "predecessor_id": 14,
+        "successor_id": 15,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 14,
+        "successor_id": 16,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 15,
+        "successor_id": 17,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 16,
+        "successor_id": 17,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 17,
+        "successor_id": 18,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 18,
+        "successor_id": 19,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 18,
+        "successor_id": 20,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 19,
+        "successor_id": 21,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      },
+      {
+        "predecessor_id": 20,
+        "successor_id": 21,
+        "type": "FS",
+        "lag_hours": 0,
+        "baseline_margin_hours": 0
+      }
+    ],
+    "positive_planned_waits": [
+      {
+        "task_id": 4,
+        "baseline_start_minus_latest_predecessor_release_work_hours": 106,
+        "baseline_start_minus_es_work_hours": 106
+      },
+      {
+        "task_id": 5,
+        "baseline_start_minus_latest_predecessor_release_work_hours": 72,
+        "baseline_start_minus_es_work_hours": 178
+      },
+      {
+        "task_id": 6,
+        "baseline_start_minus_latest_predecessor_release_work_hours": 1,
+        "baseline_start_minus_es_work_hours": 1
+      },
+      {
+        "task_id": 11,
+        "baseline_start_minus_latest_predecessor_release_work_hours": 12,
+        "baseline_start_minus_es_work_hours": 12
+      },
+      {
+        "task_id": 12,
+        "baseline_start_minus_latest_predecessor_release_work_hours": 56,
+        "baseline_start_minus_es_work_hours": 56
+      }
+    ],
+    "all_positive_baseline_start_offsets_from_es_hours": {
+      "4": 106,
+      "5": 178,
+      "6": 1,
+      "7": 1,
+      "11": 12,
+      "12": 56,
+      "13": 56
+    }
+  },
+  "evm_period_reconciliation": {
+    "TP1": {
+      "status_date": "2011-05-24T17:00:00",
+      "project_sv_eur": "0E-10"
+    },
+    "TP2": {
+      "status_date": "2011-06-20T17:00:00",
+      "project_sv_eur": "0.000276375"
+    },
+    "TP3": {
+      "status_date": "2011-06-27T17:00:00",
+      "project_sv_eur": "-14027.280194473"
+    },
+    "TP4": {
+      "status_date": "2011-07-12T17:00:00",
+      "project_sv_eur": "-9449.300039291"
+    },
+    "TP5": {
+      "status_date": "2011-07-29T17:00:00",
+      "project_sv_eur": "0E-9"
+    }
+  },
+  "focus_activities": {
+    "12": {
+      "name": "delivering and installing I55 PABX",
+      "duration_work_hours": 40,
+      "es": "2011-06-10T08:00:00",
+      "ef": "2011-06-16T17:00:00",
+      "ls": "2011-06-24T08:00:00",
+      "lf": "2011-06-30T17:00:00",
+      "total_float_work_hours": 80,
+      "critical": false,
+      "near_critical_by_total_float": false,
+      "baseline_start": "2011-06-21T08:00:00",
+      "baseline_finish": "2011-06-27T17:00:00",
+      "baseline_start_minus_es_work_hours": 56,
+      "late_start_minus_baseline_start_work_hours": 24,
+      "resource_assignments": [
+        {
+          "resource_id": 3,
+          "name": "technician",
+          "assigned_people": 3,
+          "capacity_people": 3
+        },
+        {
+          "resource_id": 5,
+          "name": "steeplejack",
+          "assigned_people": 1,
+          "capacity_people": 1
+        }
+      ],
+      "evm": {
+        "TP3": {
+          "status_date": "2011-06-27T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "14027.2802734375",
+          "ev_eur": "0",
+          "sv_eur": "-14027.2802734375"
+        },
+        "TP4": {
+          "status_date": "2011-07-12T17:00:00",
+          "status": "Finished",
+          "actual_start": "2011-07-05T08:00:00",
+          "actual_start_minus_baseline_start_work_hours": 80,
+          "pv_eur": "14027.2802734375",
+          "ev_eur": "14027.2802734375",
+          "sv_eur": "0E-10"
+        }
+      }
+    },
+    "13": {
+      "name": "programming telephone exchange (PABX)",
+      "duration_work_hours": 40,
+      "es": "2011-06-17T08:00:00",
+      "ef": "2011-06-23T17:00:00",
+      "ls": "2011-07-01T08:00:00",
+      "lf": "2011-07-07T17:00:00",
+      "total_float_work_hours": 80,
+      "critical": false,
+      "near_critical_by_total_float": false,
+      "baseline_start": "2011-06-28T08:00:00",
+      "baseline_finish": "2011-07-04T17:00:00",
+      "baseline_start_minus_es_work_hours": 56,
+      "late_start_minus_baseline_start_work_hours": 24,
+      "resource_assignments": [
+        {
+          "resource_id": 4,
+          "name": "programmer",
+          "assigned_people": 1,
+          "capacity_people": 1
+        }
+      ],
+      "evm": {
+        "TP3": {
+          "status_date": "2011-06-27T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "0",
+          "ev_eur": "0",
+          "sv_eur": "0"
+        },
+        "TP4": {
+          "status_date": "2011-07-12T17:00:00",
+          "status": "Started",
+          "actual_start": "2011-07-12T08:00:00",
+          "actual_start_minus_baseline_start_work_hours": 80,
+          "pv_eur": "4550",
+          "ev_eur": "1990.00000953674",
+          "sv_eur": "-2559.99999046326"
+        }
+      }
+    },
+    "17": {
+      "name": "installing control location OSPC",
+      "duration_work_hours": 16,
+      "es": "2011-07-08T08:00:00",
+      "ef": "2011-07-11T17:00:00",
+      "ls": "2011-07-08T08:00:00",
+      "lf": "2011-07-11T17:00:00",
+      "total_float_work_hours": 0,
+      "critical": true,
+      "near_critical_by_total_float": false,
+      "baseline_start": "2011-07-08T08:00:00",
+      "baseline_finish": "2011-07-11T17:00:00",
+      "baseline_start_minus_es_work_hours": 0,
+      "late_start_minus_baseline_start_work_hours": 0,
+      "resource_assignments": [
+        {
+          "resource_id": 3,
+          "name": "technician",
+          "assigned_people": 3,
+          "capacity_people": 3
+        },
+        {
+          "resource_id": 4,
+          "name": "programmer",
+          "assigned_people": 1,
+          "capacity_people": 1
+        }
+      ],
+      "evm": {
+        "TP3": {
+          "status_date": "2011-06-27T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "0",
+          "ev_eur": "0",
+          "sv_eur": "0"
+        },
+        "TP4": {
+          "status_date": "2011-07-12T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "5881.30004882813",
+          "ev_eur": "0",
+          "sv_eur": "-5881.30004882813"
+        }
+      }
+    },
+    "18": {
+      "name": "testing control location OSPC",
+      "duration_work_hours": 8,
+      "es": "2011-07-12T08:00:00",
+      "ef": "2011-07-12T17:00:00",
+      "ls": "2011-07-12T08:00:00",
+      "lf": "2011-07-12T17:00:00",
+      "total_float_work_hours": 0,
+      "critical": true,
+      "near_critical_by_total_float": false,
+      "baseline_start": "2011-07-12T08:00:00",
+      "baseline_finish": "2011-07-12T17:00:00",
+      "baseline_start_minus_es_work_hours": 0,
+      "late_start_minus_baseline_start_work_hours": 0,
+      "resource_assignments": [
+        {
+          "resource_id": 3,
+          "name": "technician",
+          "assigned_people": 1,
+          "capacity_people": 3
+        },
+        {
+          "resource_id": 4,
+          "name": "programmer",
+          "assigned_people": 1,
+          "capacity_people": 1
+        }
+      ],
+      "evm": {
+        "TP3": {
+          "status_date": "2011-06-27T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "0",
+          "ev_eur": "0",
+          "sv_eur": "0"
+        },
+        "TP4": {
+          "status_date": "2011-07-12T17:00:00",
+          "status": "Not Started",
+          "actual_start": null,
+          "actual_start_minus_baseline_start_work_hours": null,
+          "pv_eur": "1008",
+          "ev_eur": "0",
+          "sv_eur": "-1008"
+        }
+      }
+    }
+  },
+  "known_resource_checks": {
+    "recorded_baseline_load": {
+      "1": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "2": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "3": {
+        "capacity_people": 3,
+        "peak_people": 3,
+        "overloaded_hours": 0
+      },
+      "4": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "5": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "6": {
+        "capacity_people": 9,
+        "peak_people": 6,
+        "overloaded_hours": 0
+      }
+    },
+    "earliest_cpm_load_diagnostic_only": {
+      "1": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "2": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "3": {
+        "capacity_people": 3,
+        "peak_people": 6,
+        "overloaded_hours": 40
+      },
+      "4": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "5": {
+        "capacity_people": 1,
+        "peak_people": 1,
+        "overloaded_hours": 0
+      },
+      "6": {
+        "capacity_people": 9,
+        "peak_people": 6,
+        "overloaded_hours": 0
+      }
+    },
+    "early_technician_conflict": {
+      "task_ids": [
+        9,
+        12
+      ],
+      "demand_people": 6,
+      "capacity_people": 3,
+      "duration_work_hours": 40,
+      "start": "2011-06-10T08:00:00",
+      "finish": "2011-06-16T17:00:00"
+    },
+    "task_12_diagnostic": {
+      "precedence_release": "2011-06-10T08:00:00",
+      "technician_full_capacity_until": "2011-06-20T17:00:00",
+      "baseline_start": "2011-06-21T08:00:00",
+      "hours_with_zero_technician_headroom_after_release": 56,
+      "interpretation": "Consistent with a modeled capacity constraint at fixed baseline demand, not a documented historic cause."
+    },
+    "smoothing_peak_lower_bounds_people": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 6
+    },
+    "hypothetical_simultaneous_load_17_18_people": {
+      "3": 4,
+      "4": 2
+    }
+  },
+  "task_6_missing_resource_data": {
+    "baseline_start": "2011-05-24T09:00:00",
+    "baseline_finish": "2011-05-24T10:00:00",
+    "baseline_duration_work_hours": 1,
+    "baseline_resource_demand_cell": "Baseline Schedule!I9",
+    "baseline_demand_blank": true,
+    "five_tracking_demands_blank": true,
+    "protrack_assignment_rows": 0,
+    "missing": [
+      "resource identity and type",
+      "assignment units",
+      "planned resource work or time profile"
+    ],
+    "actual_resource_demand_verified": false,
+    "baseline_resource_cost_eur": 0,
+    "baseline_fixed_cost_eur": 1,
+    "known_headroom_people_during_baseline_task_6_by_resource_id": {
+      "1": 1,
+      "2": 0,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 9
+    },
+    "resource_feasible_scope": "Recorded assignments only. Full feasibility including task 6 cannot be established."
+  },
+  "evaluated_options": [
+    {
+      "method": "Resource Leveling",
+      "retained": false,
+      "decision": "No documented baseline overload to remove.",
+      "quantitative_evidence": "Zero overload hours across the 344-hour baseline for the 24 recorded assignments. The early CPM diagnostic has 40 overloaded technician hours at 6 people versus capacity 3.",
+      "missing_condition": "Complete work and resource demand for activity 6 and evidence of a baseline overload or a changed capacity constraint."
+    },
+    {
+      "method": "Resource Smoothing",
+      "retained": false,
+      "decision": "No demonstrated peak reduction with fixed duration, assignment units and a 43-day finish.",
+      "quantitative_evidence": "Every baseline peak is already at its theoretical lower bound from a single assignment or concurrent zero-float assignments. Activities 15 and 16 jointly require 6 subcontracted technicians.",
+      "missing_condition": "A different measurable smoothing objective and verified operational flexibility to improve it."
+    },
+    {
+      "method": "Crashing",
+      "retained": false,
+      "decision": "Critical candidates identified but shortening feasibility is unverified.",
+      "quantitative_evidence": "Activities 17 and 18 have 0 hours total float and baseline durations 16 and 8 hours. Both already use the only programmer; activity 17 also uses 3 of 3 technicians.",
+      "missing_condition": "Verified minimum durations, crew or productivity response, feasible added capacity and incremental cost."
+    },
+    {
+      "method": "Fast Tracking",
+      "retained": false,
+      "decision": "The examined overlap is incompatible with the recorded FS link and capacities.",
+      "quantitative_evidence": "Overlapping 17 and 18 at full recorded assignments needs 4 technicians against capacity 3 and 2 programmers against capacity 1. Two existing SS links each have a 24-hour lag.",
+      "missing_condition": "Approved partial handoffs and validated load/work profiles permitting overlap, with any rework risk assessed."
+    },
+    {
+      "method": "Resequencing",
+      "retained": false,
+      "decision": "No verified project finish or cost gain.",
+      "quantitative_evidence": "The 56-hour wait before activity 12 coincides with zero technician headroom after its FS release. Activities 4 and 5 wait 106 and 72 hours but their branch does not govern the 43-day finish.",
+      "missing_condition": "Confirmed alternative sequence, verified handoff and availability constraints, and a measurable gain."
+    }
+  ],
+  "retained_candidates": []
+}
