@@ -1,0 +1,22 @@
+Activity ID,Activity Name,Duration,Baseline Start,Baseline Finish,Calendar,Constraints,Source Reference
+1,order license,3d,2011-05-18T08:00:00,2011-05-20T17:00:00,Agenda,,XLSX Baseline Schedule!A4:H4; P2X Activity UniqueID=1
+2,final order,1d,2011-05-23T08:00:00,2011-05-23T17:00:00,Agenda,,XLSX Baseline Schedule!A5:H5; P2X Activity UniqueID=2
+3,ordering equipment,1d,2011-05-24T08:00:00,2011-05-24T17:00:00,Agenda,,XLSX Baseline Schedule!A6:H6; P2X Activity UniqueID=3
+4,discussion list,1d,2011-06-10T10:00:00,2011-06-13T10:00:00,Agenda,,XLSX Baseline Schedule!A7:H7; P2X Activity UniqueID=4
+5,final discussion list,1d,2011-06-24T10:00:00,2011-06-27T10:00:00,Agenda,,XLSX Baseline Schedule!A8:H8; P2X Activity UniqueID=5
+6,key technical area,1h,2011-05-24T09:00:00,2011-05-24T10:00:00,Agenda,,XLSX Baseline Schedule!A9:H9; P2X Activity UniqueID=6
+7,technische ruimte klaar and DECT meting,4h,2011-05-24T10:00:00,2011-05-24T15:00:00,Agenda,,XLSX Baseline Schedule!A10:H10; P2X Activity UniqueID=7
+8,"installing 19"" cabinets",1d,2011-05-25T08:00:00,2011-05-25T17:00:00,Agenda,,XLSX Baseline Schedule!A11:H11; P2X Activity UniqueID=8
+9,delivering and installing glassfiber,18d,2011-05-26T08:00:00,2011-06-20T17:00:00,Agenda,,XLSX Baseline Schedule!A12:H12; P2X Activity UniqueID=9
+10,putting 69 UTP cables in resident rooms,8d,2011-05-31T08:00:00,2011-06-09T17:00:00,Agenda,,XLSX Baseline Schedule!A13:H13; P2X Activity UniqueID=10
+11,putting UTP cables with DECT and MIVA toilet,5d,2011-06-01T13:00:00,2011-06-08T12:00:00,Agenda,,XLSX Baseline Schedule!A14:H14; P2X Activity UniqueID=11
+12,delivering and installing I55 PABX,5d,2011-06-21T08:00:00,2011-06-27T17:00:00,Agenda,,XLSX Baseline Schedule!A15:H15; P2X Activity UniqueID=12
+13,programming telephone exchange (PABX),5d,2011-06-28T08:00:00,2011-07-04T17:00:00,Agenda,,XLSX Baseline Schedule!A16:H16; P2X Activity UniqueID=13
+14,"delivering and installing NOVAbox, IMS, alarmconverter",5d,2011-06-10T08:00:00,2011-06-16T17:00:00,Agenda,,XLSX Baseline Schedule!A17:H17; P2X Activity UniqueID=14
+15,assemble nurse call units 69 pieces,15d,2011-06-17T08:00:00,2011-07-07T17:00:00,Agenda,,XLSX Baseline Schedule!A18:H18; P2X Activity UniqueID=15
+16,assembly and installation other components  regarding nurse call units,15d,2011-06-17T08:00:00,2011-07-07T17:00:00,Agenda,,XLSX Baseline Schedule!A19:H19; P2X Activity UniqueID=16
+17,installing control location OSPC,2d,2011-07-08T08:00:00,2011-07-11T17:00:00,Agenda,,XLSX Baseline Schedule!A20:H20; P2X Activity UniqueID=17
+18,testing control location OSPC,1d,2011-07-12T08:00:00,2011-07-12T17:00:00,Agenda,,XLSX Baseline Schedule!A21:H21; P2X Activity UniqueID=18
+19,nurses training 2 days,2d,2011-07-13T08:00:00,2011-07-14T17:00:00,Agenda,,XLSX Baseline Schedule!A22:H22; P2X Activity UniqueID=19
+20,prepare delivery,2d,2011-07-13T08:00:00,2011-07-14T17:00:00,Agenda,,XLSX Baseline Schedule!A23:H23; P2X Activity UniqueID=20
+21,final delivery,1d,2011-07-15T08:00:00,2011-07-15T17:00:00,Agenda,,XLSX Baseline Schedule!A24:H24; P2X Activity UniqueID=21
