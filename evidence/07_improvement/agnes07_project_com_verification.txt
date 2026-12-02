@@ -1,0 +1,45 @@
+AGNES-07 — Microsoft Project Professional 16.0 COM read-back
+Computer: Windows Admin
+Comparison files:
+- C2011-05_Telecom_System_Agnes_Resource_Model_v0.2.mpp
+- C2011-05_Telecom_System_Agnes_Resource_Leveled_v0.3.mpp
+
+Project finish in both files: 2011-07-15 17:00
+Tasks: 21
+Resources: 6
+Assignments: 24
+
+RESOURCE COMPARISON
+Resource | MaxUnits | v0.2 Overallocated | v0.3 Overallocated | Work hours (both) | Cost EUR (both)
+project leader | 1 | False | False | 72 | 7200.00
+procurement manager | 1 | False | False | 8 | 440.00
+technician | 3 | True | False | 656 | 30176.00
+programmer | 1 | False | False | 80 | 6400.00
+steeplejack | 1 | False | False | 40 | 200.00
+subcontracted technicians | 9 | False | False | 1152 | 63590.40
+TOTAL | - | 1 flagged resource | 0 flagged resources | 2008 | 108006.40
+
+TASK AND ASSIGNMENT READ-BACK
+Task 9 — delivering and installing glassfiber
+- Both models: 2011-05-26 to 2011-06-20
+- technician: 3 units; Work 25,920 Project minutes; Cost EUR 19,872
+
+Task 12 — delivering and installing I55 PABX
+- v0.2: 2011-06-10 to 2011-06-16; Total Slack 4,800 minutes
+- v0.3: 2011-06-21 to 2011-06-27; Total Slack 1,440 minutes
+- technician: 3 units; Work 7,200 Project minutes; Cost EUR 5,520
+- steeplejack: 1 unit; Work 2,400 Project minutes; Cost EUR 200
+- v0.3 Leveling Delay field: 15,840 elapsed minutes
+
+Task 13 — programming telephone exchange (PABX)
+- v0.2: 2011-06-17 to 2011-06-23; Total Slack 4,800 minutes
+- v0.3: 2011-06-28 to 2011-07-04; Total Slack 1,440 minutes
+- programmer: 1 unit; Work 2,400 Project minutes; Cost EUR 3,200
+
+INTERPRETATION
+- Only technician is flagged overallocated in v0.2.
+- No resource is flagged overallocated in v0.3.
+- Resource Work and Cost are identical between v0.2 and v0.3 for all six resource types.
+- The two affected task dates in v0.3 match the published baseline.
+- The project finish date is unchanged.
+- This is a manually specified leveling scenario; not an assertion that Microsoft Project's automatic Level Now selected the same result.

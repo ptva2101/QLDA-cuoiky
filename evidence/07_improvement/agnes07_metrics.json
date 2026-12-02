@@ -1,0 +1,79 @@
+{
+  "project_id": "C2011-05",
+  "analysis": "AGNES-07 quantitative comparison",
+  "source_models": {
+    "before": "C2011-05_Telecom_System_Agnes_Resource_Model_v0.2.mpp",
+    "after": "C2011-05_Telecom_System_Agnes_Resource_Leveled_v0.3.mpp"
+  },
+  "verification": "Microsoft Project Professional 16.0 COM read-back on Windows Admin",
+  "calendar": {
+    "working_days": "Monday-Friday",
+    "working_hours_per_day": 8,
+    "project_start": "2011-05-18T08:00:00",
+    "project_finish": "2011-07-15T17:00:00",
+    "total_working_hours": 344
+  },
+  "resource_conflict": {
+    "task_ids": [
+      9,
+      12
+    ],
+    "overlap_start": "2011-06-10T08:00:00",
+    "overlap_finish": "2011-06-16T17:00:00",
+    "overlap_working_days": 5,
+    "overlap_working_hours": 40,
+    "task_9_technicians": 3,
+    "task_12_technicians": 3,
+    "technician_capacity": 3,
+    "peak_demand_before": 6,
+    "peak_utilization_before_percent": 200,
+    "peak_demand_after": 3,
+    "peak_utilization_after_percent": 100,
+    "excess_technician_person_hours": 120
+  },
+  "schedule": {
+    "task_12": {
+      "v0_2_start": "2011-06-10T08:00:00",
+      "v0_2_finish": "2011-06-16T17:00:00",
+      "baseline_start": "2011-06-21T08:00:00",
+      "baseline_finish": "2011-06-27T17:00:00",
+      "v0_3_start": "2011-06-21T08:00:00",
+      "v0_3_finish": "2011-06-27T17:00:00"
+    },
+    "task_13": {
+      "v0_2_start": "2011-06-17T08:00:00",
+      "v0_2_finish": "2011-06-23T17:00:00",
+      "baseline_start": "2011-06-28T08:00:00",
+      "baseline_finish": "2011-07-04T17:00:00",
+      "v0_3_start": "2011-06-28T08:00:00",
+      "v0_3_finish": "2011-07-04T17:00:00"
+    },
+    "shift_working_hours": 56,
+    "shared_float_before_hours": 80,
+    "shared_float_after_hours": 24,
+    "shared_float_used_hours": 56,
+    "task_12_leveling_delay_elapsed_minutes": 15840,
+    "project_finish_unchanged": true,
+    "critical_activity_count_before": 14,
+    "critical_activity_count_after": 14
+  },
+  "resource_totals": {
+    "planned_work_person_hours_before": 2008,
+    "planned_work_person_hours_after": 2008,
+    "planned_cost_eur_before": 108006.4,
+    "planned_cost_eur_after": 108006.4,
+    "planned_cost_delta_eur": 0
+  },
+  "baseline_comparison": {
+    "baseline_resource_feasible_for_recorded_assignments": true,
+    "baseline_over_capacity_hours": 0,
+    "interpretation": "v0.3 restores baseline dates; v0.2 overload is specific to the CPM early-start scenario"
+  },
+  "limitations": [
+    "Task 6 has no documented resource assignment.",
+    "Assignments are planned, not actual resource usage.",
+    "No independent actual resource-cost evidence supports a realized cost-saving claim.",
+    "v0.3 is a manual leveling scenario, not a claim about automatic Level Now output.",
+    "EVM records actual completion on 2011-07-29, 10 working days after baseline; v0.3 does not prove this delay would have been avoided."
+  ]
+}

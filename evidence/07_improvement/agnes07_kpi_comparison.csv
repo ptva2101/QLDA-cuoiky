@@ -1,0 +1,14 @@
+metric,before_v0_2,after_v0_3,unit,formula_or_source,interpretation
+overallocated_resource_count,1,0,resource types,Microsoft Project Resource.Overallocated,One flagged resource removed
+technician_peak_demand,6,3,persons,Task 9 plus Task 12 during overlap vs Task 9 only after delay,Peak demand in the identified window
+technician_capacity,3,3,persons,Resource Max Units,Capacity unchanged
+technician_peak_utilization,200,100,percent,demand divided by Max Units times 100,100 percentage-point reduction
+over_capacity_window,40,0,working hours,5 working days times 8 hours,CPM early-start scenario only
+excess_technician_demand,120,0,person-hours,(6 minus 3) times 40 working hours,Modeled excess demand not actual overtime
+project_finish,2011-07-15 17:00,2011-07-15 17:00,local project date,Microsoft Project ProjectFinish,No finish-date change
+critical_activity_count,14,14,activities,Microsoft Project Critical flag,No critical-path change
+planned_resource_work,2008,2008,person-hours,Sum of six resource Work values,No change in assigned work
+planned_resource_cost,108006.40,108006.40,EUR,Sum of six resource Cost values,No planned resource-cost reduction
+planned_resource_cost_delta,0,0,EUR,after minus before,No cost saving demonstrated
+task_12_slack,80,24,working hours,TotalSlack minutes divided by 60,56 hours of shared path slack consumed
+task_13_slack,80,24,working hours,TotalSlack minutes divided by 60,Same shared path float; do not add with task 12

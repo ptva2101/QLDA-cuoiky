@@ -1,0 +1,8 @@
+resource,max_units,work_v0_2_hours,work_v0_3_hours,cost_v0_2_eur,cost_v0_3_eur,overallocated_v0_2,overallocated_v0_3
+project leader,1,72,72,7200.00,7200.00,false,false
+procurement manager,1,8,8,440.00,440.00,false,false
+technician,3,656,656,30176.00,30176.00,true,false
+programmer,1,80,80,6400.00,6400.00,false,false
+steeplejack,1,40,40,200.00,200.00,false,false
+subcontracted technicians,9,1152,1152,63590.40,63590.40,false,false
+TOTAL,,2008,2008,108006.40,108006.40,1 resource,0 resources
