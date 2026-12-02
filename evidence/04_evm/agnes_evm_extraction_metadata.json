@@ -1,0 +1,342 @@
+{
+  "project_id": "C2011-05",
+  "source_workbook": {
+    "path": "data/raw/agnes/C2011-05 Telecom System Agnes.xlsx",
+    "sha256": "2cba5051fdf69ff26e4a28f864ac13ad61d2a4775e4e623536d5b1aae074346f",
+    "sha256_matches_agnes_01": true
+  },
+  "source_sheets": [
+    "Tracking Overview",
+    "Project Control - TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5"
+  ],
+  "source_ranges": {
+    "overview_header": "Tracking Overview!A2:AN2",
+    "overview_records": "Tracking Overview!A3:AN7",
+    "period_status_date": "C1",
+    "activity_headers": "A4:X4, AA4:AF4",
+    "project_totals_row": 5,
+    "activity_records": "A6:X26, AA6:AF26"
+  },
+  "outputs": {
+    "overview": {
+      "path": "data/processed/agnes_evm_overview.csv",
+      "records": 5,
+      "columns": 40,
+      "duplicate_header_source_columns": {
+        "p-factor": [
+          "N",
+          "AI"
+        ],
+        "EAC(t)-ED (PF=SPI)": [
+          "S",
+          "T"
+        ],
+        "SPI(t)": [
+          "AF",
+          "AM"
+        ],
+        "CPI": [
+          "AG",
+          "AK"
+        ]
+      },
+      "sha256": "dfeda8da06d228dbf200f1a2d5e9896c5b25e10d9a774c7d79fd5ac6977ff047"
+    },
+    "activities": {
+      "path": "data/processed/agnes_evm_activities.csv",
+      "records": 105,
+      "columns": 32,
+      "sha256": "ddb4f53033f14a498caf9d337d8c7eb65d76cfe0dee59d7c8ae231620f68e1ee"
+    }
+  },
+  "integrity_checks": {
+    "tracking_periods": 5,
+    "activities_per_period": {
+      "TP1": 21,
+      "TP2": 21,
+      "TP3": 21,
+      "TP4": 21,
+      "TP5": 21
+    },
+    "unique_tracking_period_and_activity_pairs": 105,
+    "activity_ids_and_names_match_agnes_02a_per_period": true,
+    "all_status_dates_match_repository_tracking_dates": true,
+    "all_project_pv_ev_ac_match_between_overview_and_tracking_sheets_full_precision": true,
+    "activity_sums_match_project_by_metric_and_period_full_precision_count": 3,
+    "activity_sums_match_project_by_metric_and_period_at_cent_count": 15,
+    "activity_sums_comparisons": 15,
+    "ev_equals_ac_project_periods_full_precision": 2,
+    "ev_equals_ac_project_periods_at_cent": 5,
+    "ev_equals_ac_activity_records_full_precision": 100,
+    "ev_equals_ac_activity_records_at_cent": 105,
+    "numeric_representation": "Stored decimal cell values in XLSX worksheet XML; comparison uses Decimal.",
+    "cent_comparison": "Round each compared value to two decimal places using ROUND_HALF_UP. Sum unrounded activity values first.",
+    "csv_round_trip_verified": true
+  },
+  "period_checks": [
+    {
+      "tracking_period": "TP1",
+      "sheet": "Project Control - TP1",
+      "status_date": "2011-05-24T17:00:00",
+      "matches_repository_tracking_date": true,
+      "activity_count": 21,
+      "project_row_matches_overview_pv_ev_ac_full_precision": true,
+      "pv_ev_ac_reconciliation": {
+        "PV": {
+          "project_total_eur": "13526.6396484375",
+          "activity_sum_eur": "13526.6396484375",
+          "activity_sum_minus_project_eur": "0",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": true,
+          "matches_at_cent": true
+        },
+        "EV": {
+          "project_total_eur": "13526.6396484375",
+          "activity_sum_eur": "13526.6396484375",
+          "activity_sum_minus_project_eur": "0",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": true,
+          "matches_at_cent": true
+        },
+        "AC": {
+          "project_total_eur": "13526.6396484375",
+          "activity_sum_eur": "13526.6396484375",
+          "activity_sum_minus_project_eur": "0",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": true,
+          "matches_at_cent": true
+        }
+      },
+      "ev_vs_ac": {
+        "project_ev_minus_ac_eur": "0",
+        "project_equal_full_precision": true,
+        "project_equal_at_cent": true,
+        "activity_sum_equal_full_precision": true,
+        "activity_sum_equal_at_cent": true,
+        "activities_equal_full_precision": 21,
+        "activities_equal_at_cent": 21,
+        "activity_ids_differing_full_precision": [],
+        "activity_ids_differing_at_cent": []
+      },
+      "blank_cells_by_field": {
+        "Resource Demand": 1,
+        "Actual Start": 16,
+        "Relative actual duration": 16,
+        "Relative actual cost": 16
+      }
+    },
+    {
+      "tracking_period": "TP2",
+      "sheet": "TP2",
+      "status_date": "2011-06-20T17:00:00",
+      "matches_repository_tracking_date": true,
+      "activity_count": 21,
+      "project_row_matches_overview_pv_ev_ac_full_precision": true,
+      "pv_ev_ac_reconciliation": {
+        "PV": {
+          "project_total_eur": "115357.889733887",
+          "activity_sum_eur": "115357.88973388675",
+          "activity_sum_minus_project_eur": "-2.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "EV": {
+          "project_total_eur": "115357.890010262",
+          "activity_sum_eur": "115357.89001026155",
+          "activity_sum_minus_project_eur": "-4.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "AC": {
+          "project_total_eur": "115357.889733887",
+          "activity_sum_eur": "115357.88973388675",
+          "activity_sum_minus_project_eur": "-2.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        }
+      },
+      "ev_vs_ac": {
+        "project_ev_minus_ac_eur": "0.000276375",
+        "project_equal_full_precision": false,
+        "project_equal_at_cent": true,
+        "activity_sum_equal_full_precision": false,
+        "activity_sum_equal_at_cent": true,
+        "activities_equal_full_precision": 19,
+        "activities_equal_at_cent": 21,
+        "activity_ids_differing_full_precision": [
+          15,
+          16
+        ],
+        "activity_ids_differing_at_cent": []
+      },
+      "blank_cells_by_field": {
+        "Resource Demand": 1,
+        "Actual Start": 8,
+        "Relative actual duration": 8,
+        "Relative actual cost": 8
+      }
+    },
+    {
+      "tracking_period": "TP3",
+      "sheet": "TP3",
+      "status_date": "2011-06-27T17:00:00",
+      "matches_repository_tracking_date": true,
+      "activity_count": 21,
+      "project_row_matches_overview_pv_ev_ac_full_precision": true,
+      "pv_ev_ac_reconciliation": {
+        "PV": {
+          "project_total_eur": "143433.170007324",
+          "activity_sum_eur": "143433.17000732425",
+          "activity_sum_minus_project_eur": "2.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "EV": {
+          "project_total_eur": "129405.889812851",
+          "activity_sum_eur": "129405.88981285095",
+          "activity_sum_minus_project_eur": "-5E-11",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "AC": {
+          "project_total_eur": "129405.889733887",
+          "activity_sum_eur": "129405.88973388675",
+          "activity_sum_minus_project_eur": "-2.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        }
+      },
+      "ev_vs_ac": {
+        "project_ev_minus_ac_eur": "0.000078964",
+        "project_equal_full_precision": false,
+        "project_equal_at_cent": true,
+        "activity_sum_equal_full_precision": false,
+        "activity_sum_equal_at_cent": true,
+        "activities_equal_full_precision": 19,
+        "activities_equal_at_cent": 21,
+        "activity_ids_differing_full_precision": [
+          15,
+          16
+        ],
+        "activity_ids_differing_at_cent": []
+      },
+      "blank_cells_by_field": {
+        "Resource Demand": 1,
+        "Actual Start": 7,
+        "Relative actual duration": 7,
+        "Relative actual cost": 7
+      }
+    },
+    {
+      "tracking_period": "TP4",
+      "sheet": "TP4",
+      "status_date": "2011-07-12T17:00:00",
+      "matches_repository_tracking_date": true,
+      "activity_count": 21,
+      "project_row_matches_overview_pv_ev_ac_full_precision": true,
+      "pv_ev_ac_reconciliation": {
+        "PV": {
+          "project_total_eur": "176069.270056152",
+          "activity_sum_eur": "176069.27005615238",
+          "activity_sum_minus_project_eur": "3.8E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "EV": {
+          "project_total_eur": "166619.970016861",
+          "activity_sum_eur": "166619.97001686099",
+          "activity_sum_minus_project_eur": "-1E-11",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "AC": {
+          "project_total_eur": "166619.970007324",
+          "activity_sum_eur": "166619.97000732425",
+          "activity_sum_minus_project_eur": "2.5E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        }
+      },
+      "ev_vs_ac": {
+        "project_ev_minus_ac_eur": "0.000009537",
+        "project_equal_full_precision": false,
+        "project_equal_at_cent": true,
+        "activity_sum_equal_full_precision": false,
+        "activity_sum_equal_at_cent": true,
+        "activities_equal_full_precision": 20,
+        "activities_equal_at_cent": 21,
+        "activity_ids_differing_full_precision": [
+          13
+        ],
+        "activity_ids_differing_at_cent": []
+      },
+      "blank_cells_by_field": {
+        "Resource Demand": 1,
+        "Actual Start": 5,
+        "Relative actual duration": 5,
+        "Relative actual cost": 5
+      }
+    },
+    {
+      "tracking_period": "TP5",
+      "sheet": "TP5",
+      "status_date": "2011-07-29T17:00:00",
+      "matches_repository_tracking_date": true,
+      "activity_count": 21,
+      "project_row_matches_overview_pv_ev_ac_full_precision": true,
+      "pv_ev_ac_reconciliation": {
+        "PV": {
+          "project_total_eur": "180485.270056152",
+          "activity_sum_eur": "180485.27005615238",
+          "activity_sum_minus_project_eur": "3.8E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "EV": {
+          "project_total_eur": "180485.270056152",
+          "activity_sum_eur": "180485.27005615238",
+          "activity_sum_minus_project_eur": "3.8E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        },
+        "AC": {
+          "project_total_eur": "180485.270056152",
+          "activity_sum_eur": "180485.27005615238",
+          "activity_sum_minus_project_eur": "3.8E-10",
+          "activity_sum_minus_project_at_cent_eur": "0.00",
+          "matches_full_precision": false,
+          "matches_at_cent": true
+        }
+      },
+      "ev_vs_ac": {
+        "project_ev_minus_ac_eur": "0",
+        "project_equal_full_precision": true,
+        "project_equal_at_cent": true,
+        "activity_sum_equal_full_precision": true,
+        "activity_sum_equal_at_cent": true,
+        "activities_equal_full_precision": 21,
+        "activities_equal_at_cent": 21,
+        "activity_ids_differing_full_precision": [],
+        "activity_ids_differing_at_cent": []
+      },
+      "blank_cells_by_field": {
+        "Resource Demand": 1
+      }
+    }
+  ]
+}
