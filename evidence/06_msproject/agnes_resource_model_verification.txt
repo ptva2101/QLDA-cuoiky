@@ -1,0 +1,14 @@
+AGNES-06A - Microsoft Project resource model verification
+Project version: 16.0
+Source MPP preserved: C:\Users\Admin\Documents\QLDA_Agnes\C2011-05_Telecom_System_Agnes_CPM_v0.1.mpp
+New MPP: C:\Users\Admin\Documents\QLDA_Agnes\C2011-05_Telecom_System_Agnes_Resource_Model_v0.2.mpp
+Activities: 21
+Resource types imported: 6
+Assignments imported and read back: 24
+Task 6 assignments: 0 (source data absent; intentionally left unassigned)
+Critical activities: 1, 2, 3, 8, 9, 10, 14, 15, 16, 17, 18, 19, 20, 21
+Schedule preserved: 21/21 tasks; start, finish, duration, predecessors, Total Slack and Critical unchanged from v0.1
+Baseline dates preserved in Baseline Start/Finish fields
+Resource assignments are the published plan; not actual usage
+Resource 6 Accrue At fields: not supplied by source; left at Project default
+No resource leveling was run

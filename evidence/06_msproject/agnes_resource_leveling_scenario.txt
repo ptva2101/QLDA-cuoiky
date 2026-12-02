@@ -1,0 +1,17 @@
+AGNES-06B - Resource leveling scenario verification
+Source model: C:\Users\Admin\Documents\QLDA_Agnes\C2011-05_Telecom_System_Agnes_Resource_Model_v0.2.mpp
+Scenario model: C:\Users\Admin\Documents\QLDA_Agnes\C2011-05_Telecom_System_Agnes_Resource_Leveled_v0.3.mpp
+Microsoft Project version: 16.0
+Tasks: 21; resource types: 6; assignments retained: 24
+Original v0.2 model preserved unchanged
+Resource-leveling action: explicit 15,840 elapsed-minute LevelingDelay on task 12
+Task 12: 2011-06-21 08:00:00 to 2011-06-27 17:00:00; remaining Total Slack: 1440 minutes
+Task 13: 2011-06-28 08:00:00 to 2011-07-04 17:00:00; remaining Total Slack: 1440 minutes
+Technician Max Units: 3; Overallocated: False
+All resources within capacity: True
+Project finish unchanged: 2011-07-15 17:00:00
+Critical path unchanged: 1, 2, 3, 8, 9, 10, 14, 15, 16, 17, 18, 19, 20, 21
+Only task 12 and its dependent task 13 changed dates; all other task dates and all predecessor links preserved
+This is a tested alternative scenario, not actual historical performance
+Task 6 remains unassigned because the source provides no resource demand for it
+No task splitting or resource addition was assumed

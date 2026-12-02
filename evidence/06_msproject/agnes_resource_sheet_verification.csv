@@ -1,0 +1,7 @@
+"ResourceID","Name","Type","MaxUnits","StandardRate","CostPerUse","AccrueAt"
+"1","project leader","0","1","€100.00/hr","0","Not set in source; left at Project default"
+"2","procurement manager","0","1","€55.00/hr","0","Not set in source; left at Project default"
+"3","technician","0","3","€46.00/hr","0","Not set in source; left at Project default"
+"4","programmer","0","1","€80.00/hr","0","Not set in source; left at Project default"
+"5","steeplejack","0","1","€0.00/hr","200","Not set in source; left at Project default"
+"6","subcontracted technicians","0","9","€55.20/hr","0","Not set in source; left at Project default"

@@ -1,0 +1,7 @@
+"ResourceID","Name","MaxUnits","Overallocated","AssignmentCount","WorkMinutes","Cost"
+"1","project leader","1","False","6","4320","7200"
+"2","procurement manager","1","False","1","480","440"
+"3","technician","3","False","7","39360","30176"
+"4","programmer","1","False","4","4800","6400"
+"5","steeplejack","1","False","1","2400","200"
+"6","subcontracted technicians","9","False","5","69120","63590.4"
