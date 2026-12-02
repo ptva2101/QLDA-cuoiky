@@ -1,0 +1,84 @@
+{
+  "project": "C2011-05 Telecom System Agnes",
+  "stage": "AGNES-08",
+  "status": "drafted_from_verified_AGNES_01_to_07_evidence",
+  "key_results": {
+    "cpm": {
+      "activities": 21,
+      "dependencies": 27,
+      "fs": 25,
+      "ss": 2,
+      "ss_lag_workdays": 3,
+      "duration_workdays": 43,
+      "duration_workhours": 344,
+      "critical_activities": 14,
+      "noncritical_activities": 7,
+      "critical_route_combinations": 4,
+      "finish": "2011-07-15T17:00:00"
+    },
+    "evm": {
+      "tp3": {
+        "spi": 0.902,
+        "sv_eur": -14027.28,
+        "sv_t_workdays": -3.625,
+        "spi_t": 0.875
+      },
+      "tp4": {
+        "spi": 0.946,
+        "sv_eur": -9449.3,
+        "sv_t_workdays": -4,
+        "spi_t": 0.9
+      },
+      "tp5": {
+        "spi": 1,
+        "sv_t_workdays": -10,
+        "spi_t": 0.8113207547
+      },
+      "actual_finish": "2011-07-29T17:00:00",
+      "delay_workdays": 10,
+      "delay_calendar_days": 14
+    },
+    "resources": {
+      "types": 6,
+      "assignments": 24,
+      "baseline_over_capacity_workhours": 0,
+      "baseline_hours_checked": 344,
+      "planned_work_person_hours": 2008,
+      "planned_resource_cost_eur": 108006.4,
+      "task6_missing_assignment": true
+    },
+    "leveling": {
+      "v02_technician_peak_demand": 6,
+      "technician_capacity": 3,
+      "overlap_workhours": 40,
+      "modeled_excess_person_hours": 120,
+      "task12_13_shift_workhours": 56,
+      "shared_float_before_workhours": 80,
+      "shared_float_after_workhours": 24,
+      "project_finish_unchanged": true,
+      "planned_cost_delta_eur": 0
+    }
+  },
+  "conclusions": [
+    "CPM reproduces the 43-working-day baseline under documented calendar and dependency assumptions.",
+    "The project finished 10 working days after baseline according to the workbook calendar.",
+    "CPI near 1 is not independent evidence of actual cost control because AC nearly equals EV in the source export.",
+    "The published baseline is resource-feasible for 24 recorded assignments; task 6 demand is unknown.",
+    "v0.3 removes overload in the CPM early-start scenario and restores baseline dates for tasks 12 and 13; it does not prove historical delay avoidance or cost savings."
+  ],
+  "limitations": [
+    "Task 6 resource demand missing.",
+    "No task-level Actual Finish field.",
+    "No independent actual cost records.",
+    "Holiday list blank in workbook.",
+    "v0.3 is a manual what-if scenario."
+  ],
+  "outputs": [
+    "docs/agnes08_conclusion_discussion_recommendations.md",
+    "docs/agnes08_defense_guide.md",
+    "evidence/08_final/agnes08_evidence_matrix.csv",
+    "evidence/08_final/agnes08_recommendations.csv",
+    "evidence/08_final/agnes08_summary.json",
+    "scripts/agnes08_verify.py"
+  ]
+}
