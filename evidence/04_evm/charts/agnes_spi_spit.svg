@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="633.6pt" height="352.8pt" viewBox="0 0 633.6 352.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Hiệu suất tiến độ theo giá trị và thời gian</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Hiệu suất tiến độ theo giá trị và thời gian</dc:title>
+    <dc:description>Nguồn: DSLIB v3.4, Tracking Overview và lịch Agenda. Các chỉ số được tính lại.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 352.8
+L 633.6 352.8
+L 633.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 82.368 250.488
+L 614.592 250.488
+L 614.592 45.864
+L 82.368 45.864
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mcf4d679db7" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mcf4d679db7" x="106.56" y="250.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(96.385 265.846281)">TP1</text>
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(90.709687 278.163875)">24/05</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mcf4d679db7" x="304.494545" y="250.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(294.319545 265.846281)">TP2</text>
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(288.644233 278.163875)">20/06</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mcf4d679db7" x="355.810909" y="250.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(345.635909 265.846281)">TP3</text>
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(339.960597 278.163875)">27/06</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mcf4d679db7" x="465.774545" y="250.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(455.599545 265.846281)">TP4</text>
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(449.924233 278.163875)">12/07</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mcf4d679db7" x="590.4" y="250.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(580.225 265.846281)">TP5</text>
+      <text style="font: 11px 'DejaVu Sans'" transform="translate(574.549688 278.163875)">29/07</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font: 11px 'DejaVu Sans'; text-anchor: middle" x="348.48" y="298.277313" transform="rotate(-0 348.48 298.277313)">Kỳ theo dõi · 2011</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 82.368 234.439059
+L 614.592 234.439059
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="m5ec3ec2a08" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5ec3ec2a08" x="82.368" y="234.439059" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 11px 'DejaVu Sans'; text-anchor: end" x="75.368" y="238.618199" transform="rotate(-0 75.368 238.618199)">0.80</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 82.368 194.316706
+L 614.592 194.316706
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m5ec3ec2a08" x="82.368" y="194.316706" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 11px 'DejaVu Sans'; text-anchor: end" x="75.368" y="198.495847" transform="rotate(-0 75.368 198.495847)">0.85</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 82.368 154.194353
+L 614.592 154.194353
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m5ec3ec2a08" x="82.368" y="154.194353" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font: 11px 'DejaVu Sans'; text-anchor: end" x="75.368" y="158.373494" transform="rotate(-0 75.368 158.373494)">0.90</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 82.368 114.072
+L 614.592 114.072
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m5ec3ec2a08" x="82.368" y="114.072" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font: 11px 'DejaVu Sans'; text-anchor: end" x="75.368" y="118.251141" transform="rotate(-0 75.368 118.251141)">0.95</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 82.368 73.949647
+L 614.592 73.949647
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m5ec3ec2a08" x="82.368" y="73.949647" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font: 11px 'DejaVu Sans'; text-anchor: end" x="75.368" y="78.128788" transform="rotate(-0 75.368 78.128788)">1.00</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font: 11px 'DejaVu Sans'; text-anchor: middle" x="44.588156" y="148.176" transform="rotate(-90 44.588156 148.176)">Chỉ số (tỷ số)</text>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 82.368 73.949647
+L 614.592 73.949647
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #5b6770; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 106.56 73.949647
+L 304.494545 73.949645
+L 355.810909 152.426263
+L 465.774545 117.015442
+L 590.4 73.949647
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke: #255da6; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m897ad2371c" d="M 0 3.5
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874
+C 3.131218 1.81853 3.5 0.928211 3.5 0
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874
+C -1.81853 3.131218 -0.928211 3.5 0 3.5
+z
+" style="stroke: #255da6"/>
+    </defs>
+    <g clip-path="url(#pcecd1b3d56)">
+     <use xlink:href="#m897ad2371c" x="106.56" y="73.949647" style="fill: #255da6; stroke: #255da6"/>
+     <use xlink:href="#m897ad2371c" x="304.494545" y="73.949645" style="fill: #255da6; stroke: #255da6"/>
+     <use xlink:href="#m897ad2371c" x="355.810909" y="152.426263" style="fill: #255da6; stroke: #255da6"/>
+     <use xlink:href="#m897ad2371c" x="465.774545" y="117.015442" style="fill: #255da6; stroke: #255da6"/>
+     <use xlink:href="#m897ad2371c" x="590.4" y="73.949647" style="fill: #255da6; stroke: #255da6"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 106.56 73.949647
+L 304.494545 73.949647
+L 355.810909 174.255529
+L 465.774545 154.194353
+L 590.4 225.354752
+" clip-path="url(#pcecd1b3d56)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a44b11; stroke-width: 2"/>
+    <defs>
+     <path id="mb23623a635" d="M -3.5 3.5
+L 3.5 3.5
+L 3.5 -3.5
+L -3.5 -3.5
+z
+" style="stroke: #a44b11; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pcecd1b3d56)">
+     <use xlink:href="#mb23623a635" x="106.56" y="73.949647" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+     <use xlink:href="#mb23623a635" x="304.494545" y="73.949647" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+     <use xlink:href="#mb23623a635" x="355.810909" y="174.255529" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+     <use xlink:href="#mb23623a635" x="465.774545" y="154.194353" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+     <use xlink:href="#mb23623a635" x="590.4" y="225.354752" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 82.368 250.488
+L 82.368 45.864
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.368 250.488
+L 614.592 250.488
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font: 700 18px 'DejaVu Sans'; text-anchor: start" x="82.368" y="31.864" transform="rotate(-0 82.368 31.864)">Hiệu suất tiến độ theo giá trị và thời gian</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_19">
+     <path d="M 92.268 202.158469
+L 103.268 202.158469
+L 114.268 202.158469
+" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #5b6770; stroke-width: 1.5"/>
+    </g>
+    <g id="text_14">
+     <text style="font: 11px 'DejaVu Sans'; text-anchor: start" x="123.068" y="206.008469" transform="rotate(-0 123.068 206.008469)">Mốc đúng tiến độ = 1</text>
+    </g>
+    <g id="line2d_20">
+     <path d="M 92.268 218.304406
+L 103.268 218.304406
+L 114.268 218.304406
+" style="fill: none; stroke: #255da6; stroke-width: 2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#m897ad2371c" x="103.268" y="218.304406" style="fill: #255da6; stroke: #255da6"/>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font: 11px 'DejaVu Sans'; text-anchor: start" x="123.068" y="222.154406" transform="rotate(-0 123.068 222.154406)">SPI = EV/PV</text>
+    </g>
+    <g id="line2d_21">
+     <path d="M 92.268 234.450344
+L 103.268 234.450344
+L 114.268 234.450344
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #a44b11; stroke-width: 2"/>
+     <g>
+      <use xlink:href="#mb23623a635" x="103.268" y="234.450344" style="fill-opacity: 0; stroke: #a44b11; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font: 11px 'DejaVu Sans'; text-anchor: start" x="123.068" y="238.300344" transform="rotate(-0 123.068 238.300344)">SPI(t) = ES/AT</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="fill: #5b6770; font: 9px 'DejaVu Sans'; text-anchor: start" x="82.368" y="323.1648" transform="rotate(-0 82.368 323.1648)">Ở TP5, SPI trở về 1. SPI(t) vẫn là 0,811 vì cần 53 ngày cho khối lượng kế hoạch 43 ngày.</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #5b6770; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="82.368" y="339.0408" transform="rotate(-0 82.368 339.0408)">Nguồn: DSLIB v3.4, Tracking Overview và lịch Agenda. Các chỉ số được tính lại.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcecd1b3d56">
+   <rect x="82.368" y="45.864" width="532.224" height="204.624"/>
+  </clipPath>
+ </defs>
+</svg>
