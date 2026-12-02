@@ -7,6 +7,7 @@ Original v0.2 model preserved unchanged
 Resource-leveling action: explicit 15,840 elapsed-minute LevelingDelay on task 12
 Task 12: 2011-06-21 08:00:00 to 2011-06-27 17:00:00; remaining Total Slack: 1440 minutes
 Task 13: 2011-06-28 08:00:00 to 2011-07-04 17:00:00; remaining Total Slack: 1440 minutes
+Tasks 12 and 13 dates match the published baseline dates exactly
 Technician Max Units: 3; Overallocated: False
 All resources within capacity: True
 Project finish unchanged: 2011-07-15 17:00:00

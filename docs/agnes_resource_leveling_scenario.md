@@ -26,12 +26,12 @@ The conflict is a result of the CPM early-start schedule in v0.2. It is not proo
 
 An explicit leveling delay was applied to task 12 so that it starts after task 9 finishes. Task 13 moves automatically because it depends on task 12.
 
-| Task | v0.2 start–finish | v0.3 start–finish | v0.3 total slack |
-|---|---|---|---:|
-| 12 — I55 PABX | 10–16 Jun 2011 | 21–27 Jun 2011 | 1,440 min (3 working days) |
-| 13 — PABX programming | 17–23 Jun 2011 | 28 Jun–4 Jul 2011 | 1,440 min (3 working days) |
+| Task | v0.2 CPM early-start | Published baseline | v0.3 leveled scenario | v0.3 total slack |
+|---|---|---|---|---:|
+| 12 — I55 PABX | 10–16 Jun 2011 | 21–27 Jun 2011 | 21–27 Jun 2011 | 1,440 min (3 working days) |
+| 13 — PABX programming | 17–23 Jun 2011 | 28 Jun–4 Jul 2011 | 28 Jun–4 Jul 2011 | 1,440 min (3 working days) |
 
-The delay is stored in Microsoft Project as a Leveling Delay of 15,840 elapsed minutes on task 12. It is a manually specified leveling scenario, not a claim that the automatic Level Now algorithm selected this exact solution.
+The delay is stored in Microsoft Project as a Leveling Delay of 15,840 elapsed minutes on task 12. It is a manually specified leveling scenario, not a claim that the automatic Level Now algorithm selected this exact solution. The resulting dates for tasks 12 and 13 match their published baseline dates exactly.
 
 ## 4. Verification results
 
@@ -57,6 +57,7 @@ The resource summary shows all six resources within their Max Units in v0.3. Wor
 - Task 6 (*key technical area*) has no documented resource assignment in the available source data. It remains unassigned rather than inventing a resource requirement.
 - Assignments represent the published plan, not actual resource usage.
 - No additional people, task splitting, or project-end extension was assumed.
+- The scenario demonstrates resource feasibility and schedule preservation, not cost savings. Assigned work quantities and planned resource costs are unchanged; actual cost data is not available to verify realized savings.
 - The scenario uses available slack to remove the technician conflict while preserving the overall project finish.
 - v0.3 is an analytical alternative for the coursework; it should be compared with the historical baseline, not described as the actual historical schedule.
 
