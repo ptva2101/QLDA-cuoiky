@@ -1,0 +1,7 @@
+Resource ID,Resource Name,Resource Type,Max Units,Standard Rate,Cost Per Use,Accrue At,Source Reference
+1,project leader,Renewable,1,100,0,,"XLSX Resources!A3:H3; P2X Resources/Resource FIELD0=1, DATEPERCSERIE[1]"
+2,procurement manager,Renewable,1,55,0,,"XLSX Resources!A4:H4; P2X Resources/Resource FIELD0=2, DATEPERCSERIE[2]"
+3,technician,Renewable,3,46,0,,"XLSX Resources!A5:H5; P2X Resources/Resource FIELD0=3, DATEPERCSERIE[3]"
+4,programmer,Renewable,1,80,0,,"XLSX Resources!A6:H6; P2X Resources/Resource FIELD0=4, DATEPERCSERIE[4]"
+5,steeplejack,Renewable,1,0,200,,"XLSX Resources!A7:H7; P2X Resources/Resource FIELD0=5, DATEPERCSERIE[5]"
+6,subcontracted technicians,Renewable,9,55.2,0,,"XLSX Resources!A8:H8; P2X Resources/Resource FIELD0=6, DATEPERCSERIE[6]"

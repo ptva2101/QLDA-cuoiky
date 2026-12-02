@@ -1,0 +1,286 @@
+{
+  "project_id": "C2011-05",
+  "source_files": {
+    "project_workbook": {
+      "path": "data/raw/agnes/C2011-05 Telecom System Agnes.xlsx",
+      "sha256": "2cba5051fdf69ff26e4a28f864ac13ad61d2a4775e4e623536d5b1aae074346f",
+      "matches_agnes_01": true
+    },
+    "protrack_xml": {
+      "path": "data/raw/agnes/C2011-05 Telecom System Agnes.p2x",
+      "sha256": "3329cc8e3da80da28f2b3cdb7c8ba9081a567e5093337a661b7d14d9964af1b5",
+      "matches_agnes_01": true
+    },
+    "analysis_workbook": {
+      "path": "data/raw/agnes/DSLIB_Analysis_Sheet.xlsx",
+      "sha256": "3b513f16779f49e33264c36d8f4dd4f5f36bc11fbc91caf603cabb7bb6e7a483",
+      "matches_agnes_01": true
+    }
+  },
+  "scope": "Published baseline assignments; no actual assignment usage or costs inferred.",
+  "record_counts": {
+    "resources": 6,
+    "assignments": 24,
+    "baseline_tasks": 21,
+    "tasks_with_assignments": 20,
+    "tasks_by_assignment_count": {
+      "0": 1,
+      "1": 16,
+      "2": 4
+    }
+  },
+  "assignments_by_task_id": {
+    "1": [
+      1
+    ],
+    "2": [
+      1
+    ],
+    "3": [
+      2
+    ],
+    "4": [
+      1
+    ],
+    "5": [
+      1
+    ],
+    "6": [],
+    "7": [
+      3
+    ],
+    "8": [
+      3
+    ],
+    "9": [
+      3
+    ],
+    "10": [
+      6
+    ],
+    "11": [
+      6
+    ],
+    "12": [
+      3,
+      5
+    ],
+    "13": [
+      4
+    ],
+    "14": [
+      6
+    ],
+    "15": [
+      6
+    ],
+    "16": [
+      6
+    ],
+    "17": [
+      3,
+      4
+    ],
+    "18": [
+      3,
+      4
+    ],
+    "19": [
+      4
+    ],
+    "20": [
+      1,
+      3
+    ],
+    "21": [
+      1
+    ]
+  },
+  "record_validation": {
+    "resource_ids_names_renewable_types_capacities_rates_and_per_use_match": true,
+    "assignment_task_resource_pairs_and_quantities_match_excel_resources_excel_baseline_and_protrack": true,
+    "task_names_starts_and_durations_match_protrack": true,
+    "assigned_task_resource_costs_match_at_cent_count": 20,
+    "resource_totals_match_at_cent_count": 6,
+    "tasks_with_full_precision_resource_cost_difference": {},
+    "tasks_without_source_assignments": [
+      6
+    ],
+    "task_6_baseline_demand_blank": true,
+    "task_6_tracking_demand_blank_by_sheet": {
+      "Project Control - TP1": true,
+      "TP2": true,
+      "TP3": true,
+      "TP4": true,
+      "TP5": true
+    },
+    "task_6_protrack_assignment_count": 0,
+    "task_6_work_and_resource_demand_unknown": true,
+    "accrue_at_missing_resource_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "baseline_load_audit": {
+    "source": "Baseline Schedule F:G and Agenda; finite active intervals use [start, finish). Constant units from each verified association.",
+    "baseline_start": "2011-05-18T08:00:00",
+    "baseline_finish": "2011-07-15T17:00:00",
+    "working_weekdays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "working_hour_starts": [
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16
+    ],
+    "holidays_listed": 0,
+    "working_hours_checked": 344,
+    "protrack_resource_availability_breakpoints": 0,
+    "ds_lib_classification": "Resource Feasible",
+    "classification_cell": "DSLIB!Q8 in DSLIB_Analysis_Sheet.xlsx",
+    "resource_ids_above_capacity": [],
+    "resource_feasible_for_recorded_assignments": true,
+    "resources": [
+      {
+        "resource_id": 1,
+        "resource_name": "project leader",
+        "capacity_people": "1",
+        "assignment_count": 6,
+        "planned_work_person_hours": "72",
+        "planned_cost_eur": "7200",
+        "source_cost_eur": "7200",
+        "calculated_minus_source_cost_eur": "0",
+        "peak_assigned_people": "1",
+        "first_peak_start": "2011-05-18T08:00:00",
+        "first_peak_task_ids": [
+          1
+        ],
+        "work_hours_at_capacity": 72,
+        "work_hours_above_capacity": 0
+      },
+      {
+        "resource_id": 2,
+        "resource_name": "procurement manager",
+        "capacity_people": "1",
+        "assignment_count": 1,
+        "planned_work_person_hours": "8",
+        "planned_cost_eur": "440",
+        "source_cost_eur": "440",
+        "calculated_minus_source_cost_eur": "0",
+        "peak_assigned_people": "1",
+        "first_peak_start": "2011-05-24T08:00:00",
+        "first_peak_task_ids": [
+          3
+        ],
+        "work_hours_at_capacity": 8,
+        "work_hours_above_capacity": 0
+      },
+      {
+        "resource_id": 3,
+        "resource_name": "technician",
+        "capacity_people": "3",
+        "assignment_count": 7,
+        "planned_work_person_hours": "656",
+        "planned_cost_eur": "30176",
+        "source_cost_eur": "30176",
+        "calculated_minus_source_cost_eur": "0",
+        "peak_assigned_people": "3",
+        "first_peak_start": "2011-05-25T08:00:00",
+        "first_peak_task_ids": [
+          8
+        ],
+        "work_hours_at_capacity": 208,
+        "work_hours_above_capacity": 0
+      },
+      {
+        "resource_id": 4,
+        "resource_name": "programmer",
+        "capacity_people": "1",
+        "assignment_count": 4,
+        "planned_work_person_hours": "80",
+        "planned_cost_eur": "6400",
+        "source_cost_eur": "6400",
+        "calculated_minus_source_cost_eur": "0",
+        "peak_assigned_people": "1",
+        "first_peak_start": "2011-06-28T08:00:00",
+        "first_peak_task_ids": [
+          13
+        ],
+        "work_hours_at_capacity": 80,
+        "work_hours_above_capacity": 0
+      },
+      {
+        "resource_id": 5,
+        "resource_name": "steeplejack",
+        "capacity_people": "1",
+        "assignment_count": 1,
+        "planned_work_person_hours": "40",
+        "planned_cost_eur": "200",
+        "source_cost_eur": "200",
+        "calculated_minus_source_cost_eur": "0",
+        "peak_assigned_people": "1",
+        "first_peak_start": "2011-06-21T08:00:00",
+        "first_peak_task_ids": [
+          12
+        ],
+        "work_hours_at_capacity": 40,
+        "work_hours_above_capacity": 0
+      },
+      {
+        "resource_id": 6,
+        "resource_name": "subcontracted technicians",
+        "capacity_people": "9",
+        "assignment_count": 5,
+        "planned_work_person_hours": "1152",
+        "planned_cost_eur": "63590.4",
+        "source_cost_eur": "63590.3984375",
+        "calculated_minus_source_cost_eur": "0.0015625",
+        "peak_assigned_people": "6",
+        "first_peak_start": "2011-06-01T13:00:00",
+        "first_peak_task_ids": [
+          10,
+          11
+        ],
+        "work_hours_at_capacity": 0,
+        "work_hours_above_capacity": 0
+      }
+    ]
+  },
+  "derived_fields": {
+    "work": "Working hours within task baseline interval times assignment units, in person-hours.",
+    "planned_cost": "Work times hourly standard rate plus assigned units times resource cost per use, in EUR.",
+    "total_planned_work_person_hours": "2008",
+    "total_planned_resource_cost_eur": "108006.4"
+  },
+  "outputs": {
+    "data/processed/agnes_resources.csv": {
+      "records": 6,
+      "sha256": "adf8f75f7692d3ddf46f0163bcd236f46a9365098367e6f00f02415a4e7b29ad"
+    },
+    "data/processed/agnes_resource_assignments.csv": {
+      "records": 24,
+      "sha256": "d6b4b282fa89d014504fdc4d92f1f4ac347748bf0d7a628938c4baa9dddb138c"
+    },
+    "data/processed/agnes_resources_msproject.csv": {
+      "records": 6,
+      "sha256": "9f3943bdd367c8bf8042d12633666cea474dabd45117b5511e876583c5e7009a"
+    },
+    "data/processed/agnes_assignments_msproject.csv": {
+      "records": 24,
+      "sha256": "9032ce9c1e658acc8300ac532a85a2e18a56002dac2ca0ceefce81111b07a7f4"
+    }
+  }
+}

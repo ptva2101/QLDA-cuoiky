@@ -1,0 +1,7 @@
+Resource ID,Resource Name,Type,Max Units,Standard Rate,Cost Per Use,Accrue At
+1,project leader,Work,100%,100/h,0,
+2,procurement manager,Work,100%,55/h,0,
+3,technician,Work,300%,46/h,0,
+4,programmer,Work,100%,80/h,0,
+5,steeplejack,Work,100%,0/h,200,
+6,subcontracted technicians,Work,900%,55.2/h,0,

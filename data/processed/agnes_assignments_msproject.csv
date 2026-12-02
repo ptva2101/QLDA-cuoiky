@@ -1,0 +1,25 @@
+Task ID,Task Name,Resource ID,Resource Name,Units,Work
+1,order license,1,project leader,100%,24h
+2,final order,1,project leader,100%,8h
+3,ordering equipment,2,procurement manager,100%,8h
+4,discussion list,1,project leader,100%,8h
+5,final discussion list,1,project leader,100%,8h
+7,technische ruimte klaar and DECT meting,3,technician,200%,8h
+8,"installing 19"" cabinets",3,technician,300%,24h
+9,delivering and installing glassfiber,3,technician,300%,432h
+10,putting 69 UTP cables in resident rooms,6,subcontracted technicians,300%,192h
+11,putting UTP cables with DECT and MIVA toilet,6,subcontracted technicians,300%,120h
+12,delivering and installing I55 PABX,3,technician,300%,120h
+12,delivering and installing I55 PABX,5,steeplejack,100%,40h
+13,programming telephone exchange (PABX),4,programmer,100%,40h
+14,"delivering and installing NOVAbox, IMS, alarmconverter",6,subcontracted technicians,300%,120h
+15,assemble nurse call units 69 pieces,6,subcontracted technicians,300%,360h
+16,assembly and installation other components  regarding nurse call units,6,subcontracted technicians,300%,360h
+17,installing control location OSPC,3,technician,300%,48h
+17,installing control location OSPC,4,programmer,100%,16h
+18,testing control location OSPC,3,technician,100%,8h
+18,testing control location OSPC,4,programmer,100%,8h
+19,nurses training 2 days,4,programmer,100%,16h
+20,prepare delivery,1,project leader,100%,16h
+20,prepare delivery,3,technician,100%,16h
+21,final delivery,1,project leader,100%,8h
