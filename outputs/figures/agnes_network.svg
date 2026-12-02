@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1020" viewBox="0 0 1500 1020">
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="30" font-family="Arial" font-size="23" font-weight="bold" fill="#1f2937">Agnes — CPM precedence network</text>
+<text x="25" y="53" font-family="Arial" font-size="12" fill="#4b5563">Red nodes/links = critical; dashed links = SS +3 working days. Layout is schematic by early-start offset.</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L7 3z" fill="#8793a1"/></marker><marker id="acr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L7 3z" fill="#c83c3c"/></marker></defs>
+<path d="M260 87 C290 87, 142 130, 172 130" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M332 130 C362 130, 166 173, 196 173" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M332 130 C362 130, 166 216, 196 216" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M332 130 C362 130, 166 302, 196 302" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M356 173 C386 173, 190 388, 220 388" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M356 216 C386 216, 190 259, 220 259" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M380 259 C410 259, 598 603, 628 603" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M356 302 C386 302, 169.0 345, 199.0 345" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M359.0 345 C389.0 345, 190 388, 220 388" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M380 388 C410 388, 214 431, 244 431" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M404 431 C434 431, 286 474, 316 474" fill="none" stroke="#c83c3c" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#acr)"/>
+<text x="360.0" y="446.5" font-family="Arial" font-size="9" fill="#8b2c2c">SS +3d</text>
+<path d="M404 431 C434 431, 286 517, 316 517" fill="none" stroke="#aab2bb" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text x="360.0" y="468.0" font-family="Arial" font-size="9" fill="#8b2c2c">SS +3d</text>
+<path d="M476 474 C506 474, 478 560, 508 560" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M476 474 C506 474, 478 646, 508 646" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M476 517 C506 517, 478 560, 508 560" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M476 517 C506 517, 478 646, 508 646" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M668 560 C698 560, 598 603, 628 603" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M788 603 C818 603, 958 775, 988 775" fill="none" stroke="#aab2bb" stroke-width="1.2"  marker-end="url(#ar)"/>
+<path d="M668 646 C698 646, 598 689, 628 689" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M668 646 C698 646, 598 732, 628 732" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M788 689 C818 689, 958 775, 988 775" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M788 732 C818 732, 958 775, 988 775" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M1148 775 C1178 775, 1006 818, 1036 818" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M1196 818 C1226 818, 1030 861, 1060 861" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M1196 818 C1226 818, 1030 904, 1060 904" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M1220 861 C1250 861, 1078 947, 1108 947" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<path d="M1220 904 C1250 904, 1078 947, 1108 947" fill="none" stroke="#c83c3c" stroke-width="2.5"  marker-end="url(#acr)"/>
+<rect x="100" y="74" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="106" y="91" font-family="Arial" font-size="10" fill="#1f2937">1: Order license</text>
+<rect x="172" y="117" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="178" y="134" font-family="Arial" font-size="10" fill="#1f2937">2: Final order</text>
+<rect x="196" y="160" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="202" y="177" font-family="Arial" font-size="10" fill="#1f2937">3: Order equipment</text>
+<rect x="196" y="203" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="202" y="220" font-family="Arial" font-size="10" fill="#1f2937">4: Discussion list</text>
+<rect x="220" y="246" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="226" y="263" font-family="Arial" font-size="10" fill="#1f2937">5: Final discussion</text>
+<rect x="196" y="289" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="202" y="306" font-family="Arial" font-size="10" fill="#1f2937">6: Key technical area</text>
+<rect x="199.0" y="332" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="205.0" y="349" font-family="Arial" font-size="10" fill="#1f2937">7: DECT measurement</text>
+<rect x="220" y="375" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="226" y="392" font-family="Arial" font-size="10" fill="#1f2937">8: 19" cabinets</text>
+<rect x="244" y="418" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="250" y="435" font-family="Arial" font-size="10" fill="#1f2937">9: Glassfiber</text>
+<rect x="316" y="461" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="322" y="478" font-family="Arial" font-size="10" fill="#1f2937">10: 69 UTP cables</text>
+<rect x="316" y="504" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="322" y="521" font-family="Arial" font-size="10" fill="#1f2937">11: UTP/DECT/MIVA</text>
+<rect x="508" y="547" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="514" y="564" font-family="Arial" font-size="10" fill="#1f2937">12: I55 PABX</text>
+<rect x="628" y="590" width="160" height="26" rx="5" fill="#edf4fb" stroke="#54799d" stroke-width="1"/>
+<text x="634" y="607" font-family="Arial" font-size="10" fill="#1f2937">13: Program PABX</text>
+<rect x="508" y="633" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="514" y="650" font-family="Arial" font-size="10" fill="#1f2937">14: NOVAbox/IMS</text>
+<rect x="628" y="676" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="634" y="693" font-family="Arial" font-size="10" fill="#1f2937">15: Nurse call units</text>
+<rect x="628" y="719" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="634" y="736" font-family="Arial" font-size="10" fill="#1f2937">16: Other nurse-call parts</text>
+<rect x="988" y="762" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="994" y="779" font-family="Arial" font-size="10" fill="#1f2937">17: Install OSPC</text>
+<rect x="1036" y="805" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="1042" y="822" font-family="Arial" font-size="10" fill="#1f2937">18: Test OSPC</text>
+<rect x="1060" y="848" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="1066" y="865" font-family="Arial" font-size="10" fill="#1f2937">19: Nurse training</text>
+<rect x="1060" y="891" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="1066" y="908" font-family="Arial" font-size="10" fill="#1f2937">20: Prepare delivery</text>
+<rect x="1108" y="934" width="160" height="26" rx="5" fill="#fff0f0" stroke="#c83c3c" stroke-width="2"/>
+<text x="1114" y="951" font-family="Arial" font-size="10" fill="#1f2937">21: Final delivery</text>
+</svg>

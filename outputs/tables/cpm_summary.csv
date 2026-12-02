@@ -1,0 +1,16 @@
+﻿Metric,Value,Interpretation
+Project ID,C2011-05,Telecom System Agnes – IT
+CPM start,2011-05-18 08:00,Earliest project start
+CPM finish,2011-07-15 17:00,Earliest calculated finish
+Calculated duration (working days),43,43 × 8 working hours; Monday–Friday
+Source baseline duration (working days),43,Recorded in source Excel
+Difference (working days),0,Calculated duration minus source baseline
+Activities,21,All activities included
+Dependencies,27,25 FS + 2 SS
+Critical activities,14,Total Float = 0
+Non-critical activities,7,Positive Total Float
+Critical activity IDs,1;2;3;8;9;10;14;15;16;17;18;19;20;21,Zero total float
+Non-critical activity IDs,4;5;6;7;11;12;13,Positive total float
+Distinct critical route combinations,4,Parallel branches 15/16 and 19/20
+Calendar,Mon–Fri; 08:00–12:00; 13:00–17:00,8 hours/day; no holidays listed
+Cost-data limitation,AC equals EV at all five status dates,Not evidence of actual cost control; independent AC unavailable
