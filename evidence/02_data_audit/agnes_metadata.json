@@ -1,0 +1,372 @@
+{
+  "project_id": "C2011-05",
+  "project_name": "Telecom System Agnes",
+  "archive": {
+    "version": "DSLIB_v3.4",
+    "bytes": 137394368,
+    "sha256": "19f87632c589f5d49f72b5f071992efc6379df2beb35f1efd3a60ac1381dc277",
+    "file_count_including_system_entries": 1396,
+    "uncompressed_bytes": 202977249,
+    "file_counts_by_group_and_extension": {
+      "DSLIB 3.4/(no extension)": 1,
+      "DSLIB 3.4/.rtf": 1,
+      "DSLIB 3.4/.xlsx": 1,
+      "Excel/.xlsx": 231,
+      "Project Card/.pdf": 231,
+      "Protrack/.p2x": 115,
+      "Protrack/.zip": 116,
+      "__MACOSX/(no extension)": 3,
+      "__MACOSX/.4": 1,
+      "__MACOSX/.DS_Store": 1,
+      "__MACOSX/.p2x": 115,
+      "__MACOSX/.pdf": 231,
+      "__MACOSX/.rtf": 1,
+      "__MACOSX/.xlsx": 232,
+      "__MACOSX/.zip": 116
+    }
+  },
+  "files": {
+    "project_workbook": {
+      "path": "DSLIB 3.4/Excel/C2011-05 Telecom System Agnes.xlsx",
+      "bytes": 79225,
+      "sha256": "2cba5051fdf69ff26e4a28f864ac13ad61d2a4775e4e623536d5b1aae074346f",
+      "sheet_count": 18,
+      "sheets": {
+        "Baseline Schedule": {
+          "rows": 24,
+          "columns": 17,
+          "populated_cells": 341
+        },
+        "Gantt chart": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "Resources": {
+          "rows": 8,
+          "columns": 8,
+          "populated_cells": 59
+        },
+        "Risk Analysis": {
+          "rows": 24,
+          "columns": 25,
+          "populated_cells": 229
+        },
+        "Project Control - TP1": {
+          "rows": 26,
+          "columns": 32,
+          "populated_cells": 634
+        },
+        "TP2": {
+          "rows": 26,
+          "columns": 32,
+          "populated_cells": 658
+        },
+        "TP3": {
+          "rows": 26,
+          "columns": 32,
+          "populated_cells": 661
+        },
+        "TP4": {
+          "rows": 26,
+          "columns": 32,
+          "populated_cells": 667
+        },
+        "TP5": {
+          "rows": 26,
+          "columns": 32,
+          "populated_cells": 682
+        },
+        "Agenda": {
+          "rows": 28,
+          "columns": 7,
+          "populated_cells": 66
+        },
+        "Tracking Overview": {
+          "rows": 7,
+          "columns": 40,
+          "populated_cells": 243
+        },
+        "AC, EV, PV": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "CPI, SPI(t)": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "SPI, SPI(t), p-factor": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "CV": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "SV(t)": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "CPI": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        },
+        "SPI(t)": {
+          "rows": 1,
+          "columns": 1,
+          "populated_cells": 0
+        }
+      },
+      "chart_count": 20
+    },
+    "protrack_zip": {
+      "path": "DSLIB 3.4/Protrack/C2011-05 Telecom System Agnes.p2x.zip",
+      "bytes": 9378,
+      "sha256": "05d941eb84ffcdce6d9cf8a26538e140b7ddcfd02fc8f33274311bc9815b9b26"
+    },
+    "project_card": {
+      "path": "DSLIB 3.4/Project Card/C2011-05 Telecom System Agnes.pdf",
+      "bytes": 231426,
+      "sha256": "08c3f221f8169b4d91d45d9371ecf02eefc90604e8ac9560a878d8dfc92d37d4"
+    },
+    "analysis_workbook": {
+      "path": "DSLIB 3.4/DSLIB_Analysis_Sheet.xlsx",
+      "bytes": 1493726,
+      "sha256": "3b513f16779f49e33264c36d8f4dd4f5f36bc11fbc91caf603cabb7bb6e7a483",
+      "sheet_count": 4,
+      "sheets": {
+        "Overview": {
+          "rows": 110,
+          "columns": 13,
+          "populated_cells": 163
+        },
+        "DSLIB": {
+          "rows": 286,
+          "columns": 88,
+          "populated_cells": 18814
+        },
+        "Updates": {
+          "rows": 198,
+          "columns": 7,
+          "populated_cells": 368
+        },
+        "Known Problems": {
+          "rows": 232,
+          "columns": 3,
+          "populated_cells": 6
+        }
+      },
+      "chart_count": 1
+    },
+    "readme": {
+      "path": "DSLIB 3.4/Readme.rtf",
+      "bytes": 7275,
+      "sha256": "cfeef44ff91778dccc593c005ca5512a63c443449277b3d1f6d2a00387453a9f"
+    },
+    "protrack_xml": {
+      "path": "DSLIB 3.4/Protrack/C2011-05 Telecom System Agnes.p2x.zip!/C2011-05 Telecom System Agnes.p2x",
+      "bytes": 100332,
+      "sha256": "3329cc8e3da80da28f2b3cdb7c8ba9081a567e5093337a661b7d14d9964af1b5"
+    }
+  },
+  "release_index": {
+    "project_index_row": 8,
+    "resource_conflict_classification": "Resource Feasible",
+    "tracking_authenticity_code": "O",
+    "update_rows_by_version": {
+      "3.4": 16,
+      "3.3": 11,
+      "3.2": 24
+    },
+    "agnes_update_rows": [],
+    "agnes_known_problem_rows": []
+  },
+  "baseline": {
+    "activities": 21,
+    "activities_with_duration": 21,
+    "activities_with_baseline_dates": 21,
+    "activities_with_planned_cost": 21,
+    "activities_with_resource_demand": 20,
+    "relations": {
+      "FS": 25,
+      "SS": 2
+    },
+    "positive_lag_workdays": [
+      3,
+      3
+    ],
+    "planned_start": "2011-05-18T08:00:00",
+    "planned_finish": "2011-07-15T17:00:00",
+    "planned_duration": "43d",
+    "budget_at_completion_eur": 180485.27,
+    "resource_types": {
+      "Renewable": 6
+    },
+    "resource_assignments": 24,
+    "working_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "daily_working_hours": 8,
+    "listed_holidays": 0
+  },
+  "tracking": [
+    {
+      "sheet": "Project Control - TP1",
+      "status_date": "2011-05-24T17:00:00",
+      "project_tracking_duration": "5d",
+      "populated_activity_cells": {
+        "Actual Start": 5,
+        "Actual Duration": 21,
+        "Actual Cost": 21,
+        "Percentage Completed": 21,
+        "Earned Value (EV)": 21,
+        "Planned Value (PV)": 21
+      },
+      "activity_states": {
+        "Finished": 5,
+        "Not Started": 16
+      },
+      "project_evm_values_present": true,
+      "project_percent_matches_ev_over_bac": true,
+      "project_ev_and_ac_equal_to_cent": true,
+      "absolute_project_ev_ac_difference_eur": 0.0
+    },
+    {
+      "sheet": "TP2",
+      "status_date": "2011-06-20T17:00:00",
+      "project_tracking_duration": "24d",
+      "populated_activity_cells": {
+        "Actual Start": 13,
+        "Actual Duration": 21,
+        "Actual Cost": 21,
+        "Percentage Completed": 21,
+        "Earned Value (EV)": 21,
+        "Planned Value (PV)": 21
+      },
+      "activity_states": {
+        "Finished": 11,
+        "Not Started": 8,
+        "Started": 2
+      },
+      "project_evm_values_present": true,
+      "project_percent_matches_ev_over_bac": true,
+      "project_ev_and_ac_equal_to_cent": true,
+      "absolute_project_ev_ac_difference_eur": 0.000276375
+    },
+    {
+      "sheet": "TP3",
+      "status_date": "2011-06-27T17:00:00",
+      "project_tracking_duration": "29d",
+      "populated_activity_cells": {
+        "Actual Start": 14,
+        "Actual Duration": 21,
+        "Actual Cost": 21,
+        "Percentage Completed": 21,
+        "Earned Value (EV)": 21,
+        "Planned Value (PV)": 21
+      },
+      "activity_states": {
+        "Finished": 12,
+        "Not Started": 7,
+        "Started": 2
+      },
+      "project_evm_values_present": true,
+      "project_percent_matches_ev_over_bac": true,
+      "project_ev_and_ac_equal_to_cent": true,
+      "absolute_project_ev_ac_difference_eur": 7.8964e-05
+    },
+    {
+      "sheet": "TP4",
+      "status_date": "2011-07-12T17:00:00",
+      "project_tracking_duration": "40d",
+      "populated_activity_cells": {
+        "Actual Start": 16,
+        "Actual Duration": 21,
+        "Actual Cost": 21,
+        "Percentage Completed": 21,
+        "Earned Value (EV)": 21,
+        "Planned Value (PV)": 21
+      },
+      "activity_states": {
+        "Finished": 15,
+        "Not Started": 5,
+        "Started": 1
+      },
+      "project_evm_values_present": true,
+      "project_percent_matches_ev_over_bac": true,
+      "project_ev_and_ac_equal_to_cent": true,
+      "absolute_project_ev_ac_difference_eur": 9.537e-06
+    },
+    {
+      "sheet": "TP5",
+      "status_date": "2011-07-29T17:00:00",
+      "project_tracking_duration": "53d",
+      "populated_activity_cells": {
+        "Actual Start": 21,
+        "Actual Duration": 21,
+        "Actual Cost": 21,
+        "Percentage Completed": 21,
+        "Earned Value (EV)": 21,
+        "Planned Value (PV)": 21
+      },
+      "activity_states": {
+        "Finished": 21
+      },
+      "project_evm_values_present": true,
+      "project_percent_matches_ev_over_bac": true,
+      "project_ev_and_ac_equal_to_cent": true,
+      "absolute_project_ev_ac_difference_eur": 0.0
+    }
+  ],
+  "protrack": {
+    "activities": 21,
+    "relations": 27,
+    "resources": 6,
+    "resource_assignments": 24,
+    "resource_calendar_breakpoints": 0,
+    "tracking_periods": 5,
+    "tracking_records": 105,
+    "tracking_fields": [
+      "ActualCostDev",
+      "ActualDuration",
+      "ActualStart",
+      "PercentageComplete",
+      "RemainingCostDev",
+      "RemainingDuration"
+    ],
+    "nonzero_actual_cost_deviations": 0,
+    "xml_sections": [
+      "NAME",
+      "ProjectInfo",
+      "Settings",
+      "Defaults",
+      "Agenda",
+      "Activities",
+      "Relations",
+      "ActivityGroups",
+      "OutlineList",
+      "Resources",
+      "ResourceAssignments",
+      "TrackingList",
+      "Simulation",
+      "SensitivityDistributions",
+      "PSGGame"
+    ]
+  },
+  "repository_csv": {
+    "path": "agnes_tracking_dates.csv",
+    "bytes": 354,
+    "sha256": "15caab4382da46913eb15cbe3ada24f22eae77b2b3e9d76235571cda169bad3b",
+    "matching_rows": 5
+  }
+}
